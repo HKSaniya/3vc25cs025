@@ -256,3 +256,169 @@ df017424b3bd61895e289830979b7e526909a543        refs/tags/v1.1^{}
 
 Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025/3vc25cs025 (main)
 $
+8
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ git config --global user.name
+HKSaniya
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ git config --global user.email
+saniyahksaniya@gmail.com
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ git checkout main
+Already on 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ echo "I am in 9a" >>lab9a.txt
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ ^C
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ git checkout master
+error: pathspec 'master' did not match any file(s) known to git
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (main)
+$ git branch -M master
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git checkout master
+Already on 'master'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ echo "I am in 9a" >>lab9a.txt"
+> ^C
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ echo "I am in 9a" >> lab9a.txt
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git add lab9a.txt
+warning: in the working copy of 'lab9a.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git commit -m "I am in 9a branch master"
+[master e3df18a] I am in 9a branch master
+ 1 file changed, 2 insertions(+)
+ create mode 100644 lab9a.txt
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git branch cherry
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ echo "I am in 9b" >> lab9b.txt
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git add lab9b.txt
+warning: in the working copy of 'lab9b.txt', LF will be replaced by CRLF the next time Git touches it
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git commit -m "commit 9b cherry"
+[master 91817e1] commit 9b cherry
+ 1 file changed, 1 insertion(+)
+ create mode 100644 lab9b.txt
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git checkout master
+Already on 'master'
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git cherry-pick 91817e1
+On branch master
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+You are currently cherry-picking commit 91817e1.
+  (all conflicts fixed: run "git cherry-pick --continue")
+  (use "git cherry-pick --skip" to skip this patch)
+  (use "git cherry-pick --abort" to cancel the cherry-pick operation)
+
+nothing to commit, working tree clean
+The previous cherry-pick is now empty, possibly due to conflict resolution.
+If you wish to commit it anyway, use:
+
+    git commit --allow-empty
+
+Otherwise, please use 'git cherry-pick --skip'
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master|CHERRY-PICKING)
+$ git cherry-pick --skip
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git status
+On branch master
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git branch -vv
+  cherry e3df18a I am in 9a branch master
+* master 91817e1 [origin/main: ahead 3] commit 9b cherry
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git push
+fatal: The upstream branch of your current branch does not match
+the name of your current branch.  To push to the upstream branch
+on the remote, use
+
+    git push origin HEAD:main
+
+To push to the branch of the same name on the remote, use
+
+    git push origin HEAD
+
+To choose either option permanently, see push.default in 'git help config'.
+
+To avoid automatically configuring an upstream branch when its name
+won't match the local branch, see option 'simple' of branch.autoSetupMerge
+in 'git help config'.
+
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git push origin HEAD:main
+To https://github.com/HKSaniya/3vc25cs025.git
+ ! [rejected]        HEAD -> main (fetch first)
+error: failed to push some refs to 'https://github.com/HKSaniya/3vc25cs025.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git pull
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (8/8), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 5 (delta 3), reused 5 (delta 3), pack-reused 0 (from 0)
+Unpacking objects: 100% (5/5), 1.19 KiB | 46.00 KiB/s, done.
+From https://github.com/HKSaniya/3vc25cs025
+   ed33c6d..e251ad0  main       -> origin/main
+Merge made by the 'ort' strategy.
+ Saniya.txt | 87 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$ git push origin HEAD:main
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (8/8), 788 bytes | 197.00 KiB/s, done.
+Total 8 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 1 local object.
+To https://github.com/HKSaniya/3vc25cs025.git
+   e251ad0..7c650b1  HEAD -> main
+
+Admin@DESKTOP-H87H5KQ MINGW64 ~/OneDrive/Desktop/collegeProjects/3vc25cs025 (master)
+$
